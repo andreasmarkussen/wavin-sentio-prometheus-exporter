@@ -1,0 +1,14 @@
+[Unit]
+Description=Wavin Prometheus Exporter
+After=multi-user.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/opt/wavin-prometheus/
+ExecStart=/usr/bin/python3 /home/pi/opt/wavin-prometheus/wavinProm.py
+Restart=on-failure
+RestartSec=1s
+
+[Install]
+WantedBy=multi-user.target

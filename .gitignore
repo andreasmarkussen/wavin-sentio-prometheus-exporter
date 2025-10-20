@@ -1,0 +1,5 @@
+.env
+wavinclient.pyc wavin_home.pyc
+__pycache_
+*.pyc
+.pytest_cache

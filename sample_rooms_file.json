@@ -1,0 +1,1452 @@
+[
+    {
+        "name": "Room 1 Bryggers",
+        "code": "551553848",
+        "season": "winter",
+        "thermoStatus": "off",
+        "dryerStatus": "idle",
+        "tempDesired": 20,
+        "tempAlarmLow": 3,
+        "tempCurrent": 21.4,
+        "tempAirCurrent": 21.4,
+        "tempFloorCurrent": 327.67,
+        "tempManual": 20,
+        "tempEco": 18,
+        "tempComfort": 20,
+        "tempExtra": 23,
+        "tempLimit": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitEco": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitComfort": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitExtra": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempVacationAway": 16,
+        "tempStandBy": 6,
+        "tempSpan": {
+            "minimum": 10,
+            "maximum": 30
+        },
+        "tempNotifyHigh": null,
+        "tempNotifyHighEnabled": false,
+        "tempNotifyLow": null,
+        "tempNotifyLowEnabled": false,
+        "humidityNotifyHigh": null,
+        "humidityNotifyEnabled": false,
+        "sensorFunctionFloor": "display",
+        "sensorFunctionHumidity": "display",
+        "hysteresisTempAir": 0.2,
+        "hysteresisTempFloor": 0.2,
+        "hysteresisHumidity": 3,
+        "humidityDesired": 50,
+        "humidityCurrent": 48.3,
+        "status": "idle",
+        "mode": "ready",
+        "profile": "comfort",
+        "override": "none",
+        "overrideUntil": "1970-01-01T00:00:00.000Z",
+        "blockMode": [
+            "other"
+        ],
+        "scheduler": [
+            {
+                "days": [
+                    "mo"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "tu"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "we"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "th"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "fr"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "sa"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "su"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            }
+        ],
+        "schedulerStatus": "disabled",
+        "sortKey": 1,
+        "vacationEx": false,
+        "warnings": [],
+        "adaptiveMode": false,
+        "dryerBlocking": "other",
+        "schedulerEachDay": false
+    },
+    {
+        "name": "Room 2 Entr\u00e9",
+        "code": "568331064",
+        "season": "winter",
+        "thermoStatus": "off",
+        "dryerStatus": "idle",
+        "tempDesired": 20,
+        "tempAlarmLow": 3,
+        "tempCurrent": 22.2,
+        "tempAirCurrent": 22.2,
+        "tempFloorCurrent": 327.67,
+        "tempManual": 20,
+        "tempEco": 18,
+        "tempComfort": 20,
+        "tempExtra": 23,
+        "tempLimit": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitEco": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitComfort": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitExtra": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempVacationAway": 16,
+        "tempStandBy": 6,
+        "tempSpan": {
+            "minimum": 10,
+            "maximum": 30
+        },
+        "tempNotifyHigh": null,
+        "tempNotifyHighEnabled": false,
+        "tempNotifyLow": null,
+        "tempNotifyLowEnabled": false,
+        "humidityNotifyHigh": null,
+        "humidityNotifyEnabled": false,
+        "sensorFunctionFloor": "display",
+        "sensorFunctionHumidity": "display",
+        "hysteresisTempAir": 0.2,
+        "hysteresisTempFloor": 0.2,
+        "hysteresisHumidity": 3,
+        "humidityDesired": 50,
+        "humidityCurrent": 53.1,
+        "status": "idle",
+        "mode": "ready",
+        "profile": "comfort",
+        "override": "none",
+        "overrideUntil": "1970-01-01T00:00:00.000Z",
+        "blockMode": [
+            "other"
+        ],
+        "scheduler": [
+            {
+                "days": [
+                    "mo"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "tu"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "we"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "th"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "fr"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "sa"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "su"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            }
+        ],
+        "schedulerStatus": "disabled",
+        "sortKey": 2,
+        "vacationEx": false,
+        "warnings": [],
+        "adaptiveMode": false,
+        "dryerBlocking": "other",
+        "schedulerEachDay": false
+    },
+    {
+        "name": "Room 3 B\u00f8rnebad",
+        "code": "585108280",
+        "season": "winter",
+        "thermoStatus": "off",
+        "dryerStatus": "idle",
+        "tempDesired": 23.5,
+        "tempAlarmLow": 3,
+        "tempCurrent": 23.3,
+        "tempAirCurrent": 23.3,
+        "tempFloorCurrent": 327.67,
+        "tempManual": 23.5,
+        "tempEco": 18,
+        "tempComfort": 20,
+        "tempExtra": 23,
+        "tempLimit": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitEco": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitComfort": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitExtra": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempVacationAway": 16,
+        "tempStandBy": 6,
+        "tempSpan": {
+            "minimum": 10,
+            "maximum": 30
+        },
+        "tempNotifyHigh": null,
+        "tempNotifyHighEnabled": false,
+        "tempNotifyLow": null,
+        "tempNotifyLowEnabled": false,
+        "humidityNotifyHigh": null,
+        "humidityNotifyEnabled": false,
+        "sensorFunctionFloor": "display",
+        "sensorFunctionHumidity": "display",
+        "hysteresisTempAir": 0.2,
+        "hysteresisTempFloor": 0.2,
+        "hysteresisHumidity": 3,
+        "humidityDesired": 50,
+        "humidityCurrent": 45.5,
+        "status": "heating",
+        "mode": "ready",
+        "profile": "manual",
+        "override": "none",
+        "overrideUntil": "1970-01-01T00:00:00.000Z",
+        "blockMode": [
+            "other"
+        ],
+        "scheduler": [
+            {
+                "days": [
+                    "mo"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "tu"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "we"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "th"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "fr"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "sa"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "su"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            }
+        ],
+        "schedulerStatus": "disabled",
+        "sortKey": 3,
+        "vacationEx": false,
+        "warnings": [],
+        "adaptiveMode": false,
+        "dryerBlocking": "other",
+        "schedulerEachDay": false
+    },
+    {
+        "name": "Room 4 Kir",
+        "code": "601885496",
+        "season": "winter",
+        "thermoStatus": "off",
+        "dryerStatus": "idle",
+        "tempDesired": 22,
+        "tempAlarmLow": 3,
+        "tempCurrent": 22.2,
+        "tempAirCurrent": 22.2,
+        "tempFloorCurrent": 327.67,
+        "tempManual": 22,
+        "tempEco": 18,
+        "tempComfort": 20,
+        "tempExtra": 23,
+        "tempLimit": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitEco": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitComfort": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitExtra": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempVacationAway": 16,
+        "tempStandBy": 6,
+        "tempSpan": {
+            "minimum": 10,
+            "maximum": 30
+        },
+        "tempNotifyHigh": null,
+        "tempNotifyHighEnabled": false,
+        "tempNotifyLow": null,
+        "tempNotifyLowEnabled": false,
+        "humidityNotifyHigh": null,
+        "humidityNotifyEnabled": false,
+        "sensorFunctionFloor": "display",
+        "sensorFunctionHumidity": "display",
+        "hysteresisTempAir": 0.2,
+        "hysteresisTempFloor": 0.2,
+        "hysteresisHumidity": 3,
+        "humidityDesired": 50,
+        "humidityCurrent": 45.7,
+        "status": "idle",
+        "mode": "ready",
+        "profile": "manual",
+        "override": "none",
+        "overrideUntil": "1970-01-01T00:00:00.000Z",
+        "blockMode": [
+            "other"
+        ],
+        "scheduler": [
+            {
+                "days": [
+                    "mo"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "tu"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "we"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "th"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "fr"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "sa"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "su"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            }
+        ],
+        "schedulerStatus": "disabled",
+        "sortKey": 4,
+        "vacationEx": false,
+        "warnings": [],
+        "adaptiveMode": false,
+        "dryerBlocking": "other",
+        "schedulerEachDay": false
+    },
+    {
+        "name": "Room 5 Kris",
+        "code": "618662712",
+        "season": "winter",
+        "thermoStatus": "off",
+        "dryerStatus": "idle",
+        "tempDesired": 21,
+        "tempAlarmLow": 3,
+        "tempCurrent": 21.7,
+        "tempAirCurrent": 21.7,
+        "tempFloorCurrent": 327.67,
+        "tempManual": 21,
+        "tempEco": 18,
+        "tempComfort": 20,
+        "tempExtra": 23,
+        "tempLimit": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitEco": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitComfort": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitExtra": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempVacationAway": 16,
+        "tempStandBy": 6,
+        "tempSpan": {
+            "minimum": 10,
+            "maximum": 30
+        },
+        "tempNotifyHigh": null,
+        "tempNotifyHighEnabled": false,
+        "tempNotifyLow": null,
+        "tempNotifyLowEnabled": false,
+        "humidityNotifyHigh": null,
+        "humidityNotifyEnabled": false,
+        "sensorFunctionFloor": "display",
+        "sensorFunctionHumidity": "display",
+        "hysteresisTempAir": 0.2,
+        "hysteresisTempFloor": 0.2,
+        "hysteresisHumidity": 3,
+        "humidityDesired": 50,
+        "humidityCurrent": 47.6,
+        "status": "idle",
+        "mode": "ready",
+        "profile": "manual",
+        "override": "none",
+        "overrideUntil": "1970-01-01T00:00:00.000Z",
+        "blockMode": [
+            "other"
+        ],
+        "scheduler": [
+            {
+                "days": [
+                    "mo"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "tu"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "we"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "th"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "fr"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "sa"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "su"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            }
+        ],
+        "schedulerStatus": "disabled",
+        "sortKey": 5,
+        "vacationEx": false,
+        "warnings": [],
+        "adaptiveMode": false,
+        "dryerBlocking": "other",
+        "schedulerEachDay": false
+    },
+    {
+        "name": "Room 6 Aktivitetsrum",
+        "code": "635439928",
+        "season": "winter",
+        "thermoStatus": "off",
+        "dryerStatus": "idle",
+        "tempDesired": 22,
+        "tempAlarmLow": 3,
+        "tempCurrent": 22.5,
+        "tempAirCurrent": 22.5,
+        "tempFloorCurrent": 327.67,
+        "tempManual": 22,
+        "tempEco": 18,
+        "tempComfort": 20,
+        "tempExtra": 23,
+        "tempLimit": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitEco": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitComfort": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitExtra": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempVacationAway": 16,
+        "tempStandBy": 6,
+        "tempSpan": {
+            "minimum": 10,
+            "maximum": 30
+        },
+        "tempNotifyHigh": null,
+        "tempNotifyHighEnabled": false,
+        "tempNotifyLow": null,
+        "tempNotifyLowEnabled": false,
+        "humidityNotifyHigh": null,
+        "humidityNotifyEnabled": false,
+        "sensorFunctionFloor": "display",
+        "sensorFunctionHumidity": "display",
+        "hysteresisTempAir": 0.2,
+        "hysteresisTempFloor": 0.2,
+        "hysteresisHumidity": 3,
+        "humidityDesired": 50,
+        "humidityCurrent": 45.8,
+        "status": "idle",
+        "mode": "ready",
+        "profile": "manual",
+        "override": "none",
+        "overrideUntil": "1970-01-01T00:00:00.000Z",
+        "blockMode": [
+            "other"
+        ],
+        "scheduler": [
+            {
+                "days": [
+                    "mo"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "tu"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "we"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "th"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "fr"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "sa"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "su"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            }
+        ],
+        "schedulerStatus": "disabled",
+        "sortKey": 6,
+        "vacationEx": false,
+        "warnings": [],
+        "adaptiveMode": false,
+        "dryerBlocking": "other",
+        "schedulerEachDay": false
+    },
+    {
+        "name": "Room 7 Stue",
+        "code": "652217144",
+        "season": "winter",
+        "thermoStatus": "off",
+        "dryerStatus": "idle",
+        "tempDesired": 22,
+        "tempAlarmLow": 3,
+        "tempCurrent": 21.8,
+        "tempAirCurrent": 21.8,
+        "tempFloorCurrent": 327.67,
+        "tempManual": 22,
+        "tempEco": 18,
+        "tempComfort": 20,
+        "tempExtra": 23,
+        "tempLimit": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitEco": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitComfort": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitExtra": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempVacationAway": 16,
+        "tempStandBy": 6,
+        "tempSpan": {
+            "minimum": 10,
+            "maximum": 30
+        },
+        "tempNotifyHigh": null,
+        "tempNotifyHighEnabled": false,
+        "tempNotifyLow": null,
+        "tempNotifyLowEnabled": false,
+        "humidityNotifyHigh": null,
+        "humidityNotifyEnabled": false,
+        "sensorFunctionFloor": "display",
+        "sensorFunctionHumidity": "display",
+        "hysteresisTempAir": 0.2,
+        "hysteresisTempFloor": 0.2,
+        "hysteresisHumidity": 3,
+        "humidityDesired": 50,
+        "humidityCurrent": 49.1,
+        "status": "heating",
+        "mode": "ready",
+        "profile": "manual",
+        "override": "none",
+        "overrideUntil": "1970-01-01T00:00:00.000Z",
+        "blockMode": [
+            "other"
+        ],
+        "scheduler": [
+            {
+                "days": [
+                    "mo"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "tu"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "we"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "th"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "fr"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "sa"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "su"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            }
+        ],
+        "schedulerStatus": "disabled",
+        "sortKey": 7,
+        "vacationEx": false,
+        "warnings": [],
+        "adaptiveMode": false,
+        "dryerBlocking": "other",
+        "schedulerEachDay": false
+    },
+    {
+        "name": "Room 10 For\u00e6ldresovev\u00e6relse",
+        "code": "702548792",
+        "season": "winter",
+        "thermoStatus": "off",
+        "dryerStatus": "idle",
+        "tempDesired": 21,
+        "tempAlarmLow": 3,
+        "tempCurrent": 23.6,
+        "tempAirCurrent": 23.6,
+        "tempFloorCurrent": 327.67,
+        "tempManual": 21,
+        "tempEco": 18,
+        "tempComfort": 20,
+        "tempExtra": 23,
+        "tempLimit": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitEco": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitComfort": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitExtra": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempVacationAway": 16,
+        "tempStandBy": 6,
+        "tempSpan": {
+            "minimum": 10,
+            "maximum": 30
+        },
+        "tempNotifyHigh": null,
+        "tempNotifyHighEnabled": false,
+        "tempNotifyLow": null,
+        "tempNotifyLowEnabled": false,
+        "humidityNotifyHigh": 0,
+        "humidityNotifyEnabled": false,
+        "sensorFunctionFloor": "display",
+        "sensorFunctionHumidity": "display",
+        "hysteresisTempAir": 0.2,
+        "hysteresisTempFloor": 0.2,
+        "hysteresisHumidity": 3,
+        "humidityDesired": 50,
+        "humidityCurrent": 42.3,
+        "status": "idle",
+        "mode": "ready",
+        "profile": "manual",
+        "override": "none",
+        "overrideUntil": "1970-01-01T00:00:00.000Z",
+        "blockMode": [
+            "other"
+        ],
+        "scheduler": [
+            {
+                "days": [
+                    "mo"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "tu"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "we"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "th"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "fr"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "sa"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "su"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            }
+        ],
+        "schedulerStatus": "disabled",
+        "sortKey": 8,
+        "vacationEx": false,
+        "warnings": [],
+        "adaptiveMode": false,
+        "dryerBlocking": "other",
+        "schedulerEachDay": false
+    },
+    {
+        "name": "Room 11 For\u00e6ldrebad",
+        "code": "719326008",
+        "season": "winter",
+        "thermoStatus": "off",
+        "dryerStatus": "idle",
+        "tempDesired": 24,
+        "tempAlarmLow": 3,
+        "tempCurrent": 23.7,
+        "tempAirCurrent": 23.7,
+        "tempFloorCurrent": 327.67,
+        "tempManual": 24,
+        "tempEco": 18,
+        "tempComfort": 20,
+        "tempExtra": 23,
+        "tempLimit": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitEco": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitComfort": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitExtra": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempVacationAway": 16,
+        "tempStandBy": 6,
+        "tempSpan": {
+            "minimum": 10,
+            "maximum": 30
+        },
+        "tempNotifyHigh": null,
+        "tempNotifyHighEnabled": false,
+        "tempNotifyLow": null,
+        "tempNotifyLowEnabled": false,
+        "humidityNotifyHigh": null,
+        "humidityNotifyEnabled": false,
+        "sensorFunctionFloor": "display",
+        "sensorFunctionHumidity": "display",
+        "hysteresisTempAir": 0.2,
+        "hysteresisTempFloor": 0.2,
+        "hysteresisHumidity": 3,
+        "humidityDesired": 50,
+        "humidityCurrent": 43.3,
+        "status": "heating",
+        "mode": "ready",
+        "profile": "manual",
+        "override": "none",
+        "overrideUntil": "1970-01-01T00:00:00.000Z",
+        "blockMode": [
+            "other"
+        ],
+        "scheduler": [
+            {
+                "days": [
+                    "mo"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "tu"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "we"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "th"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "fr"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "sa"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "su"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            }
+        ],
+        "schedulerStatus": "disabled",
+        "sortKey": 9,
+        "vacationEx": false,
+        "warnings": [],
+        "adaptiveMode": false,
+        "dryerBlocking": "other",
+        "schedulerEachDay": false
+    },
+    {
+        "name": "Room 12 Skidepot",
+        "code": "736103224",
+        "season": "winter",
+        "thermoStatus": "off",
+        "dryerStatus": "idle",
+        "tempDesired": 18,
+        "tempAlarmLow": 3,
+        "tempCurrent": 23.2,
+        "tempAirCurrent": 23.2,
+        "tempFloorCurrent": 327.67,
+        "tempManual": 18,
+        "tempEco": 18,
+        "tempComfort": 20,
+        "tempExtra": 23,
+        "tempLimit": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitEco": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitComfort": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempLimitExtra": {
+            "minimum": 22,
+            "maximum": 27
+        },
+        "tempVacationAway": 16,
+        "tempStandBy": 6,
+        "tempSpan": {
+            "minimum": 10,
+            "maximum": 30
+        },
+        "tempNotifyHigh": null,
+        "tempNotifyHighEnabled": false,
+        "tempNotifyLow": null,
+        "tempNotifyLowEnabled": false,
+        "humidityNotifyHigh": null,
+        "humidityNotifyEnabled": false,
+        "sensorFunctionFloor": "display",
+        "sensorFunctionHumidity": "display",
+        "hysteresisTempAir": 0.2,
+        "hysteresisTempFloor": 0.2,
+        "hysteresisHumidity": 3,
+        "humidityDesired": 50,
+        "humidityCurrent": 40.1,
+        "status": "idle",
+        "mode": "ready",
+        "profile": "eco",
+        "override": "none",
+        "overrideUntil": "1970-01-01T00:00:00.000Z",
+        "blockMode": [
+            "other"
+        ],
+        "scheduler": [
+            {
+                "days": [
+                    "mo"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "tu"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "we"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "th"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "fr"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "sa"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            },
+            {
+                "days": [
+                    "su"
+                ],
+                "intervals": [
+                    {
+                        "start": 0,
+                        "profile": "eco"
+                    }
+                ]
+            }
+        ],
+        "schedulerStatus": "disabled",
+        "sortKey": 10,
+        "vacationEx": false,
+        "warnings": [],
+        "adaptiveMode": false,
+        "dryerBlocking": "other",
+        "schedulerEachDay": false
+    }
+]
